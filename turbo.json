@@ -1,0 +1,14 @@
+{
+  "$schema": "https://turborepo.org/schema.json",
+  "tasks": {
+	"dev": {
+	  "persistent": true,
+	  "cache": false
+	},
+	"start": {
+	  "dependsOn": ["^dev"],
+	  "persistent": true,
+	  "cache": false
+	}
+  }
+}
